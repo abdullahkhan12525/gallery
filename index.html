@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Image Gallery</title>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: "Segoe UI", sans-serif;
+    }
+
+    body {
+      background: #f4f6f9;
+      color: #333;
+    }
+
+    /* Header */
+    header {
+      background: #111827;
+      color: #fff;
+      padding: 20px 40px;
+      text-align: center;
+      font-size: 24px;
+      font-weight: 600;
+      letter-spacing: 1px;
+    }
+
+    /* Container */
+    .container {
+      max-width: 1200px;
+      margin: 40px auto;
+      padding: 0 20px;
+    }
+
+    /* Grid */
+    .gallery {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+    }
+
+    /* Card */
+    .card {
+      background: #fff;
+      border-radius: 12px;
+      overflow: hidden;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+      transition: all 0.3s ease;
+      cursor: pointer;
+    }
+
+    .card:hover {
+      transform: translateY(-8px) scale(1.02);
+      box-shadow: 0 15px 35px rgba(0,0,0,0.15);
+    }
+
+    .card img {
+      width: 100%;
+      height: 200px;
+      object-fit: cover;
+      display: block;
+    }
+
+    /* Card Content */
+    .card-content {
+      padding: 15px;
+    }
+
+    .card-title {
+      font-size: 16px;
+      font-weight: 600;
+      margin-bottom: 5px;
+      text-align: center;
+    }
+
+    .card-desc {
+      font-size: 13px;
+      color: #666;
+    }
+
+    /* Loader (optional for fetch later) */
+    .loader {
+      text-align: center;
+      margin-top: 40px;
+      font-size: 18px;
+      color: #555;
+    }
+
+    /* Responsive tweak */
+    @media(max-width: 500px) {
+      header {
+        font-size: 18px;
+        padding: 15px;
+      }
+
+    }
+      .btn-div{
+
+        width: 100%;
+        padding-top: 50px;
+        display: flex;
+        gap: 30px;
+        justify-content: center;
+        align-items: center;
+      }
+
+      .btn{
+      
+        padding: 5px 20px;
+        background: #111827;
+        color: white;
+        font-size: 20px;
+        border-radius: 5px ;
+      }
+
+  </style>
+</head>
+<body>
+
+  <header>
+    Image Gallery
+  </header>
+
+  <div class="container">
+    <div class="gallery" id="gallery">
+
+     
+
+    </div>
+
+    <div class="btn-div">
+        
+<button class="btn" onclick="prev()">prev</button>
+<button onclick="next()" class="btn">next</button>
+
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
